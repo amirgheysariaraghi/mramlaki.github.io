@@ -483,6 +483,34 @@
             .hero-image-container { height: 240px; }
             .hero-text-box h2 { font-size: 1.5rem; }
         }
+    /* ===== mramlaki modern theme v2 ===== */
+:root{--bg-dark:#0b1020;--bg-card:rgba(255,255,255,.06);--accent-warm:#38bdf8;--accent-amber:#8b5cf6;--btn-red:#ef4444;--text-light:#f1f5f9;--text-muted:#94a3b8;--radius:22px;}
+body{background:radial-gradient(1100px 620px at 8% -12%,rgba(42,171,238,.28),transparent 60%),radial-gradient(900px 520px at 108% 8%,rgba(139,92,246,.24),transparent 62%),#0b1020!important;min-height:100vh;}
+header{background:rgba(11,16,32,.55)!important;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid rgba(255,255,255,.08)!important;}
+.logo-area span,.logo-title{background:linear-gradient(90deg,#38bdf8,#8b5cf6);-webkit-background-clip:text;background-clip:text;color:transparent!important;}
+.nav-links a,nav.main-nav a{transition:color .25s,transform .25s;border-radius:12px;padding:4px 8px;}
+.nav-links a:hover,nav.main-nav a:hover{color:#38bdf8!important;transform:translateY(-1px);}
+.article-content,.card,.author-box,.faq-box,.cta-box,.related-box,.callout-box,.live-card,.tool-card,.page-hero,.milestone-box,.satire-box,.serious-box,.disclaimer-box,.tip-box,.econ-box,.formula,.loan-card,.compare-table-wrap{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.12)!important;border-radius:var(--radius)!important;backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);box-shadow:0 10px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06);}
+.card{transition:transform .35s cubic-bezier(.2,.9,.3,1.3),box-shadow .35s;}
+.card:hover{transform:translateY(-6px) scale(1.012);box-shadow:0 22px 50px rgba(56,189,248,.18);border-color:rgba(56,189,248,.45)!important;}
+.card img,.card-img,.article-image{border-radius:calc(var(--radius) - 4px) calc(var(--radius) - 4px) 0 0;}
+.article-image{border-radius:var(--radius);}
+h1,.article-title,.page-hero h1{background:linear-gradient(90deg,#e0f2fe,#38bdf8 45%,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent!important;}
+.article-content h2,h2{color:#7dd3fc!important;border-right-color:#8b5cf6!important;}
+.article-content h3,.faq-item h3,.related-box h3,.callout-box h3,.cta-box h3{color:#c4b5fd!important;}
+.btn-read-more,.related-box a:hover,.source-link{color:#38bdf8!important;}
+.btn-read-more{border-radius:999px;background:rgba(56,189,248,.12);padding:6px 14px;display:inline-flex;}
+.btn-read-more:hover{background:rgba(56,189,248,.22);}
+.cta-buttons a,.btn-yt,.btn-tg,.btn-calc,.btn-youtube-live,.btn-archive{border-radius:999px!important;transition:transform .25s,filter .25s;}
+.cta-buttons a:hover,.btn-yt:hover,.btn-tg:hover,.btn-calc:hover{transform:translateY(-2px) scale(1.03);filter:brightness(1.1);}
+.btn-tg,.cta-buttons .btn-tg{background:linear-gradient(135deg,#2aabee,#0ea5e9)!important;}
+.btn-yt,.cta-buttons .btn-yt{background:linear-gradient(135deg,#ef4444,#f97316)!important;}
+#shamsi-bar{background:rgba(11,16,32,.6)!important;border-bottom:1px solid rgba(255,255,255,.08)!important;color:#94a3b8!important;}
+footer{background:rgba(11,16,32,.7)!important;border-top:1px solid rgba(255,255,255,.08);}
+.sponsor-section{margin:2.5rem 0 1.5rem;text-align:center;}
+.sponsor-section h3{color:#7dd3fc;font-size:1.1rem;margin-bottom:1rem;}
+.sponsor-banner{width:100%;max-width:728px;height:auto;border-radius:18px;border:1px solid rgba(255,255,255,.12);box-shadow:0 12px 40px rgba(0,0,0,.35);transition:transform .35s;}
+.sponsor-banner:hover{transform:scale(1.01);}
     </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"ItemList","name":"جدیدترین مقالات مستر املاکی","itemListElement":[{"@type":"ListItem","position":1,"url":"https://mramlaki.ir/soghoote-shakhes-jahani-maskan.html"},{"@type":"ListItem","position":2,"url":"https://mramlaki.ir/economist-2027-tanz.html"},{"@type":"ListItem","position":3,"url":"https://mramlaki.ir/chehreh-no-kohne-maskan.html"},{"@type":"ListItem","position":4,"url":"https://mramlaki.ir/ejare-khane-tehran.html"},{"@type":"ListItem","position":5,"url":"https://mramlaki.ir/kasb-kar-jang-rekod.html"},{"@type":"ListItem","position":6,"url":"https://mramlaki.ir/eghtesaddanan-maskan-iran.html"}]}
@@ -711,6 +739,13 @@
         </section>
 
     </div>
+
+    <section class="sponsor-section">
+            <h3><i class="fas fa-handshake"></i> حامیان مالی</h3>
+            <a href="https://www.mrmoalemai.ir" target="_blank" rel="noopener sponsored" title="آقا معلم هوشمند">
+                <img src="sponsor-moalem-728x90.jpg" alt="آقا معلم هوشمند" class="sponsor-banner" width="728" height="90" loading="lazy" onerror="this.style.display='none'">
+            </a>
+        </section>
 
     <footer>
         <p>تمامی حقوق متعلق به <strong>وب‌سایت رسمی مستر املاکی (امیر قیصری)</strong> می‌باشد © ۱۴۰۵</p>

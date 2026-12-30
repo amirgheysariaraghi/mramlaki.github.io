@@ -5,261 +5,168 @@
     <meta name="google-site-verification" content="6gSYaWfR-699QOvokA1cDUTUWHHZCBg_KA4Do8W6bjs" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <title>مستر املاکی | امیر قیصری</title>
-
-    <!-- SEO & Meta -->
-    <meta name="description" content="وب‌سایت رسمی امیر قیصری (مستر املاکی) - تحلیل بازار املاک، آموزش مشاورین مسکن و بررسی جدیدترین اخبار اقتصاد مسکن.">
+    <title>مستر املاکی | تحلیل و پیش‌بینی بازار مسکن، قیمت آپارتمان تهران و مشاوره ایرانیان خارج</title>
+    <meta name="description" content="تحلیل و پیش‌بینی بازار مسکن ایران، بررسی قیمت آپارتمان در تهران، شاخص P/R و HPI، راهنمای وام مسکن و مشاوره صادقانه خرید ملک برای ایرانیان مقیم خارج توسط امیر قیصری.">
     <meta name="author" content="امیر قیصری">
     <link rel="canonical" href="https://mramlaki.ir/">
 
     <!-- Open Graph / Social Preview -->
     <meta property="og:type" content="website">
-    <meta property="og:title" content="مستر املاکی | امیر قیصری">
-    <meta property="og:description" content="آموزش تخصصی مشاورین املاک و تحلیل تخصصی بازار مسکن توسط امیر قیصری">
+    <meta property="og:title" content="مستر املاکی | تحلیل و پیش‌بینی بازار مسکن">
+    <meta property="og:description" content="تحلیل تخصصی بازار مسکن، قیمت آپارتمان در تهران و راهنمای خرید ملک برای ایرانیان مقیم خارج.">
     <meta property="og:image" content="https://mramlaki.ir/og-image.jpg">
     <meta property="og:url" content="https://mramlaki.ir/">
     <meta property="og:locale" content="fa_IR">
     <meta name="twitter:card" content="summary_large_image">
 
-    <!-- Favicon: فایل favicon.ico را در ریشه ریپازیتوری آپلود کنید -->
     <link rel="icon" href="/favicon.ico" type="image/x-icon">
-
-    <!-- FontAwesome & Vazirmatn WebFont -->
+    <link rel="stylesheet" href="/assets/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazirmatn@v33.003/Vazirmatn-font-face.css" rel="stylesheet" type="text/css" />
 
+    <!-- Schema.org -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://mramlaki.ir/#org",
+          "name": "مستر املاکی",
+          "url": "https://mramlaki.ir/",
+          "logo": "https://mramlaki.ir/favicon-32x32.png",
+          "founder": {
+            "@type": "Person",
+            "@id": "https://mramlaki.ir/#founder",
+            "name": "امیر قیصری"
+          },
+          "sameAs": [
+            "https://www.youtube.com/@mramlaki",
+            "https://www.aparat.com/mramlaki",
+            "https://kick.com/mramlaki",
+            "https://t.me/mramlaki1"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://mramlaki.ir/#website",
+          "url": "https://mramlaki.ir/",
+          "name": "مستر املاکی",
+          "inLanguage": "fa-IR",
+          "publisher": { "@id": "https://mramlaki.ir/#org" }
+        },
+        {
+          "@type": "ItemList",
+          "name": "جدیدترین مقالات و تحلیل‌های مستر املاکی",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "url": "https://mramlaki.ir/iraniyan-kharej.html" },
+            { "@type": "ListItem", "position": 2, "url": "https://mramlaki.ir/shahrak-aghmari-tehran.html" },
+            { "@type": "ListItem", "position": 3, "url": "https://mramlaki.ir/shakhes-gheymat-maskan-hpi.html" },
+            { "@type": "ListItem", "position": 4, "url": "https://mramlaki.ir/alan-kay-alone-metacognition.html" },
+            { "@type": "ListItem", "position": 5, "url": "https://mramlaki.ir/vaghti-pishgoui-shekast-mikhorad.html" },
+            { "@type": "ListItem", "position": 6, "url": "https://mramlaki.ir/soghoote-shakhes-jahani-maskan.html" }
+          ]
+        }
+      ]
+    }
+    </script>
+
     <style>
-        /* فونت اصلی Vazirmatn (لود مطمئن از CDN) با فالبک به B Nazanin در صورت نصب محلی */
-        @font-face {
-            font-family: 'B Nazanin';
-            src: local('B Nazanin'), local('BNazanin'), url('https://cdn.fontcdn.ir/Font/Persian/BNazanin/BNazanin.woff') format('woff');
-            font-weight: normal;
-            font-style: normal;
-            font-display: swap;
-        }
-
-        :root {
-            --bg-dark: #0f172a;
-            --bg-card: #1e293b;
-            --accent-warm: #f59e0b;
-            --accent-amber: #d97706;
-            --text-light: #f8fafc;
-            --text-muted: #94a3b8;
-            --radius: 16px;
-        }
-
-        * {
-            box-sizing: border-box;
-            margin: 0;
-            padding: 0;
-            font-family: 'Vazirmatn', 'B Nazanin', Tahoma, sans-serif !important;
-        }
-
-        body {
-            background-color: var(--bg-dark);
-            color: var(--text-light);
-            line-height: 1.8;
-            direction: rtl;
-            font-size: 1.1rem;
-        }
-
-        header {
-            background-color: rgba(15, 23, 42, 0.95);
-            backdrop-filter: blur(12px);
-            -webkit-backdrop-filter: blur(12px);
-            padding: 1rem 1.5rem;
-            position: sticky;
-            top: 0;
-            z-index: 1000;
-            border-bottom: 2px solid var(--accent-amber);
-        }
-
-        .nav-container {
-            max-width: 1100px;
-            margin: 0 auto;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .logo-title {
-            color: var(--accent-warm);
-            font-size: 1.5rem;
-            font-weight: bold;
-            display: flex;
-            align-items: center;
-            gap: 10px;
-        }
-
-        .container {
-            max-width: 1100px;
-            margin: 2rem auto;
-            padding: 0 1rem;
-        }
-
-        .live-clock-bar {
-            background: rgba(245, 158, 11, 0.08);
-            border-bottom: 1px solid rgba(245, 158, 11, 0.15);
-            text-align: center;
-            padding: 5px 8px;
-            font-size: 0.8rem;
-            color: var(--text-muted);
-            position: sticky;
-            top: 64px;
-            z-index: 999;
-        }
-
-        .live-clock-bar i {
-            color: var(--accent-warm);
-            margin-left: 4px;
-        }
-
         .hero-image-container {
             width: 100%;
-            height: 380px;
+            height: 360px;
             border-radius: var(--radius);
             overflow: hidden;
-            border: 1px solid rgba(245, 158, 11, 0.3);
-            box-shadow: 0 12px 40px rgba(0,0,0,0.6);
+            border: 1px solid rgba(56, 189, 248, 0.25);
+            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
             margin-bottom: 1.5rem;
         }
-
         .hero-image-container img {
             width: 100%;
             height: 100%;
             object-fit: cover;
+            display: block;
         }
-
         .hero-text-box {
-            background: var(--bg-card);
-            border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: var(--radius);
-            padding: 2rem;
             text-align: center;
-            margin-bottom: 3rem;
-            box-shadow: 0 8px 25px rgba(0,0,0,0.4);
         }
-
         .hero-text-box h1 {
             font-size: 2rem;
-            margin-bottom: 0.8rem;
+            margin-bottom: 0.7rem;
             color: #ffffff;
         }
-
         .hero-text-box .highlight {
-            color: var(--accent-warm);
+            color: var(--accent-amber);
         }
-
         .hero-text-box p {
             color: var(--text-muted);
-            font-size: 1.2rem;
-            margin-bottom: 1.8rem;
+            font-size: 1.05rem;
+            max-width: 780px;
+            margin: 0 auto 1.4rem auto;
         }
-
-        .social-buttons-grid {
+        .social-row {
             display: flex;
             justify-content: center;
-            gap: 12px;
+            gap: 10px;
             flex-wrap: wrap;
         }
-
-        .btn-social {
-            padding: 8px 22px;
-            border-radius: 30px;
+        .btn-pill {
+            padding: 8px 20px;
+            border-radius: 999px;
             color: #fff;
             text-decoration: none;
-            font-size: 1.05rem;
-            font-weight: bold;
+            font-weight: 700;
+            font-size: 0.95rem;
             display: inline-flex;
             align-items: center;
-            gap: 8px;
-            transition: all 0.3s ease;
+            gap: 7px;
+            transition: transform 0.2s ease, opacity 0.2s ease;
         }
-
-        .btn-social.yt { background: #dc2626; }
-        .btn-social.ap { background: #ed145b; }
-        .btn-social.tg { background: #0088cc; }
-        .btn-social.bl { background: #10b981; }
-
-        .btn-social:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 6px 20px rgba(0,0,0,0.4);
+        .btn-pill:hover {
+            transform: translateY(-2px);
+            opacity: 0.92;
         }
-
-        .section-title {
-            color: var(--accent-warm);
-            font-size: 1.5rem;
-            margin-bottom: 1.5rem;
-            border-right: 4px solid var(--accent-amber);
-            padding-right: 12px;
-            display: flex;
-            align-items: center;
-            gap: 8px;
-        }
-
-        .grid {
-            display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
-            gap: 1.8rem;
-            margin-bottom: 3rem;
-        }
-
-        .card {
-            background: var(--bg-card);
-            border-radius: var(--radius);
-            overflow: hidden;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
-
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
-            border-color: rgba(245, 158, 11, 0.3);
-        }
-
-        .card-img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-        }
-
-        .card-body {
-            padding: 1.5rem;
-        }
-
-        .card-body h4 {
-            color: var(--accent-warm);
-            font-size: 1.3rem;
-            margin-bottom: 0.8rem;
-        }
-
-        .card-body p {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-            margin-bottom: 1.2rem;
-            text-align: justify;
-        }
-
+        .btn-yt { background: #dc2626; }
+        .btn-ap { background: #ed145b; }
+        .btn-tg { background: #0088cc; }
+        .btn-bl { background: #10b981; }
         .btn-read-more {
-            color: var(--accent-warm);
+            color: var(--accent-cyan);
             text-decoration: none;
-            font-weight: bold;
-            font-size: 1.05rem;
+            font-weight: 700;
+            font-size: 0.95rem;
             display: inline-flex;
             align-items: center;
             gap: 6px;
+            margin-top: 0.8rem;
         }
-
+        .pillar-link {
+            text-decoration: none;
+            color: inherit;
+            display: block;
+            padding: 1.3rem;
+            transition: transform 0.2s ease, border-color 0.2s ease;
+        }
+        .pillar-link:hover {
+            transform: translateY(-4px);
+            border-color: rgba(56, 189, 248, 0.45);
+        }
+        .pillar-link h3 {
+            color: var(--accent-amber);
+            font-size: 1.1rem;
+            margin-bottom: 0.4rem;
+        }
+        .pillar-link p {
+            color: var(--text-muted);
+            font-size: 0.92rem;
+        }
         .video-container {
             position: relative;
             padding-bottom: 56.25%;
             height: 0;
             overflow: hidden;
-            border-radius: var(--radius) var(--radius) 0 0;
             background: #000;
         }
-
         .video-container iframe {
             position: absolute;
             top: 0;
@@ -268,514 +175,272 @@
             height: 100%;
             border: 0;
         }
-
         .about-section {
-            background: var(--bg-card);
-            border-radius: var(--radius);
-            padding: 2rem;
-            margin-bottom: 3rem;
-            border: 1px solid rgba(245, 158, 11, 0.2);
             display: flex;
             align-items: center;
-            gap: 2rem;
+            gap: 1.8rem;
             flex-wrap: wrap;
         }
-
         .about-img {
-            width: 200px;
-            height: 200px;
+            width: 170px;
+            height: 170px;
             border-radius: 50%;
             object-fit: cover;
             border: 3px solid var(--accent-amber);
-            box-shadow: 0 8px 25px rgba(0,0,0,0.5);
         }
-
         .about-content {
             flex: 1;
-            min-width: 280px;
+            min-width: 260px;
         }
-
+        .about-content h2 {
+            color: var(--accent-amber);
+            font-size: 1.45rem;
+            margin-bottom: 0.3rem;
+        }
         .about-content h3 {
-            color: var(--accent-warm);
-            font-size: 1.6rem;
-            margin-bottom: 0.5rem;
-        }
-
-        .about-content h5 {
-            color: var(--text-muted);
-            font-size: 1.15rem;
-            margin-bottom: 1rem;
-            font-weight: normal;
-        }
-
-        .about-content p {
-            color: #e2e8f0;
-            font-size: 1.1rem;
-            line-height: 1.9;
-        }
-
-        .contact-box {
-            background: var(--bg-card);
-            border-radius: var(--radius);
-            padding: 2rem;
-            max-width: 750px;
-            margin: 0 auto 3rem;
-            border: 1px solid rgba(255, 255, 255, 0.05);
-            text-align: center;
-        }
-
-        .contact-box p.contact-hint {
-            color: var(--text-muted);
-            font-size: 1.05rem;
-            margin-bottom: 1.5rem;
-        }
-
-        .bot-actions {
-            display: flex;
-            gap: 12px;
-            flex-wrap: wrap;
-            justify-content: center;
-        }
-
-        .btn-bot {
-            flex: 1;
-            min-width: 200px;
-            padding: 14px;
-            border-radius: 8px;
-            text-align: center;
-            color: #fff;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 1.05rem;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            gap: 8px;
-            transition: opacity 0.2s;
-        }
-
-        .btn-bot.tg { background: #0088cc; }
-        .btn-bot.bl { background: #10b981; }
-        .btn-bot:hover { opacity: 0.9; }
-
-        /* بخش تبلیغات و همکاری پروژه‌های ملکی */
-        .ad-section {
-            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
-            border: 2px dashed #f59e0b;
-            border-radius: 12px;
-            padding: 25px;
-            margin-bottom: 3rem;
-            text-align: center;
-            box-shadow: 0 10px 20px rgba(0,0,0,0.4);
-        }
-
-        .ad-section .ad-badge {
-            background-color: #f59e0b;
-            color: #0f172a;
-            padding: 4px 12px;
-            border-radius: 12px;
-            font-size: 0.8rem;
-            font-weight: bold;
-        }
-
-        .ad-section h2 {
-            color: #fff;
-            font-size: 1.4rem;
-            margin-top: 15px;
-            margin-bottom: 10px;
-        }
-
-        .ad-section > p {
-            color: #cbd5e1;
-            font-size: 0.95rem;
-            max-width: 700px;
-            margin: 0 auto 20px auto;
-            line-height: 1.8;
-        }
-
-        .ad-plans {
-            display: flex;
-            gap: 15px;
-            justify-content: center;
-            flex-wrap: wrap;
-            margin-bottom: 25px;
-        }
-
-        .ad-plan {
-            background: #1e293b;
-            border: 1px solid #334155;
-            border-radius: 8px;
-            padding: 15px;
-            width: 220px;
-        }
-
-        .ad-plan h4 {
-            color: #38bdf8;
-            margin: 0 0 8px 0;
-        }
-
-        .ad-plan p {
-            color: #94a3b8;
-            font-size: 0.85rem;
-            margin: 0;
-        }
-
-        .ad-actions {
-            display: flex;
-            gap: 12px;
-            justify-content: center;
-            flex-wrap: wrap;
-            align-items: center;
-        }
-
-        .ad-actions a {
-            padding: 10px 20px;
-            border-radius: 20px;
-            text-decoration: none;
-            font-weight: bold;
-            font-size: 0.9rem;
-            color: #fff;
-        }
-
-        .ad-actions a.tg { background-color: #0088cc; }
-        .ad-actions a.email { background-color: #ea4335; }
-
-        /* کارت مقاله وام مسکن */
-        .loan-card {
-            background-color: #1e293b;
-            border-radius: 8px;
-            overflow: hidden;
-            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
-            margin-bottom: 20px;
-        }
-
-        .loan-card .card-body h3 {
-            color: #f59e0b;
-            margin-top: 0;
-        }
-
-        .loan-card .card-body p {
-            color: #cbd5e1;
-            font-size: 0.9rem;
-        }
-
-        .loan-card .card-body a {
-            display: inline-block;
-            background-color: #0284c7;
-            color: #fff;
-            padding: 8px 15px;
-            border-radius: 15px;
-            text-decoration: none;
-            font-size: 0.85rem;
-            font-weight: bold;
-        }
-
-        footer {
-            text-align: center;
-            padding: 2rem 1rem;
             color: var(--text-muted);
             font-size: 1rem;
-            border-top: 1px solid rgba(255, 255, 255, 0.05);
+            font-weight: 400;
+            margin-bottom: 0.8rem;
         }
-
+        .ad-section {
+            text-align: center;
+            border: 2px dashed var(--accent-amber);
+        }
+        .ad-badge {
+            display: inline-block;
+            background: var(--accent-amber);
+            color: #0b1020;
+            padding: 4px 12px;
+            border-radius: 999px;
+            font-size: 0.8rem;
+            font-weight: 800;
+            margin-bottom: 0.8rem;
+        }
+        .sponsor-section {
+            text-align: center;
+            margin: 2rem 0 1rem;
+        }
+        .sponsor-section h3 {
+            color: var(--accent-cyan);
+            font-size: 1rem;
+            margin-bottom: 0.8rem;
+        }
+        .sponsor-banner {
+            width: 100%;
+            max-width: 728px;
+            height: auto;
+            border-radius: 14px;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+        }
         @media (max-width: 768px) {
-            .about-section { text-align: center; justify-content: center; }
-            .hero-image-container { height: 240px; }
-            .hero-text-box h2 { font-size: 1.5rem; }
+            .hero-image-container { height: 220px; }
+            .about-section { justify-content: center; text-align: center; }
         }
-    /* ===== mramlaki modern theme v2 ===== */
-:root{--bg-dark:#0b1020;--bg-card:rgba(255,255,255,.06);--accent-warm:#38bdf8;--accent-amber:#8b5cf6;--btn-red:#ef4444;--text-light:#f1f5f9;--text-muted:#94a3b8;--radius:22px;}
-body{background:radial-gradient(1100px 620px at 8% -12%,rgba(42,171,238,.28),transparent 60%),radial-gradient(900px 520px at 108% 8%,rgba(139,92,246,.24),transparent 62%),#0b1020!important;min-height:100vh;}
-header{background:rgba(11,16,32,.55)!important;backdrop-filter:blur(18px) saturate(160%);-webkit-backdrop-filter:blur(18px) saturate(160%);border-bottom:1px solid rgba(255,255,255,.08)!important;}
-.logo-area span,.logo-title{background:linear-gradient(90deg,#38bdf8,#8b5cf6);-webkit-background-clip:text;background-clip:text;color:transparent!important;}
-.nav-links a,nav.main-nav a{transition:color .25s,transform .25s;border-radius:12px;padding:4px 8px;}
-.nav-links a:hover,nav.main-nav a:hover{color:#38bdf8!important;transform:translateY(-1px);}
-.article-content,.card,.author-box,.faq-box,.cta-box,.related-box,.callout-box,.live-card,.tool-card,.page-hero,.milestone-box,.satire-box,.serious-box,.disclaimer-box,.tip-box,.econ-box,.formula,.loan-card,.compare-table-wrap{background:rgba(255,255,255,.06)!important;border:1px solid rgba(255,255,255,.12)!important;border-radius:var(--radius)!important;backdrop-filter:blur(14px) saturate(140%);-webkit-backdrop-filter:blur(14px) saturate(140%);box-shadow:0 10px 40px rgba(0,0,0,.35),inset 0 1px 0 rgba(255,255,255,.06);}
-.card{transition:transform .35s cubic-bezier(.2,.9,.3,1.3),box-shadow .35s;}
-.card:hover{transform:translateY(-6px) scale(1.012);box-shadow:0 22px 50px rgba(56,189,248,.18);border-color:rgba(56,189,248,.45)!important;}
-.card img,.card-img,.article-image{border-radius:calc(var(--radius) - 4px) calc(var(--radius) - 4px) 0 0;}
-.article-image{border-radius:var(--radius);}
-h1,.article-title,.page-hero h1{background:linear-gradient(90deg,#e0f2fe,#38bdf8 45%,#c4b5fd);-webkit-background-clip:text;background-clip:text;color:transparent!important;}
-.article-content h2,h2{color:#7dd3fc!important;border-right-color:#8b5cf6!important;}
-.article-content h3,.faq-item h3,.related-box h3,.callout-box h3,.cta-box h3{color:#c4b5fd!important;}
-.btn-read-more,.related-box a:hover,.source-link{color:#38bdf8!important;}
-.btn-read-more{border-radius:999px;background:rgba(56,189,248,.12);padding:6px 14px;display:inline-flex;}
-.btn-read-more:hover{background:rgba(56,189,248,.22);}
-.cta-buttons a,.btn-yt,.btn-tg,.btn-calc,.btn-youtube-live,.btn-archive{border-radius:999px!important;transition:transform .25s,filter .25s;}
-.cta-buttons a:hover,.btn-yt:hover,.btn-tg:hover,.btn-calc:hover{transform:translateY(-2px) scale(1.03);filter:brightness(1.1);}
-.btn-tg,.cta-buttons .btn-tg{background:linear-gradient(135deg,#2aabee,#0ea5e9)!important;}
-.btn-yt,.cta-buttons .btn-yt{background:linear-gradient(135deg,#ef4444,#f97316)!important;}
-#shamsi-bar{background:rgba(11,16,32,.6)!important;border-bottom:1px solid rgba(255,255,255,.08)!important;color:#94a3b8!important;}
-footer{background:rgba(11,16,32,.7)!important;border-top:1px solid rgba(255,255,255,.08);}
-.sponsor-section{margin:2.5rem 0 1.5rem;text-align:center;}
-.sponsor-section h3{color:#7dd3fc;font-size:1.1rem;margin-bottom:1rem;}
-.sponsor-banner{width:100%;max-width:728px;height:auto;border-radius:18px;border:1px solid rgba(255,255,255,.12);box-shadow:0 12px 40px rgba(0,0,0,.35);transition:transform .35s;}
-.sponsor-banner:hover{transform:scale(1.01);}
     </style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ItemList","name":"جدیدترین مقالات مستر املاکی","itemListElement":[{"@type":"ListItem","position":1,"url":"https://mramlaki.ir/alan-kay-alone-metacognition.html"},{"@type":"ListItem","position":2,"url":"https://mramlaki.ir/shahrak-aghmari-tehran.html"},{"@type":"ListItem","position":3,"url":"https://mramlaki.ir/vaghti-pishgoui-shekast-mikhorad.html"},{"@type":"ListItem","position":4,"url":"https://mramlaki.ir/shakhes-gheymat-maskan-hpi.html"},{"@type":"ListItem","position":5,"url":"https://mramlaki.ir/soghoote-shakhes-jahani-maskan.html"},{"@type":"ListItem","position":6,"url":"https://mramlaki.ir/economist-2027-tanz.html"}]}
-</script>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://mramlaki.ir/#org","name":"مستر املاکی","url":"https://mramlaki.ir/","logo":"https://mramlaki.ir/favicon-32x32.png","founder":{"@type":"Person","name":"امیر قیصری"},"sameAs":["https://www.youtube.com/@mralaki","https://www.aparat.com/mramlaki","https://kick.com/mramlaki","https://t.me/+hrZP7cNcvPtkM2M0"]},{"@type":"WebSite","@id":"https://mramlaki.ir/#website","url":"https://mramlaki.ir/","name":"مستر املاکی","inLanguage":"fa-IR","publisher":{"@id":"https://mramlaki.ir/#org"}}]}
-</script>
 </head>
 <body>
-<style id="shamsi-bar-style">
-#shamsi-bar{background:#090d16;color:#94a3b8;font-size:.82rem;text-align:center;padding:6px 1rem;border-bottom:1px solid rgba(245,158,11,.25);direction:rtl;}
-#shamsi-bar i{color:#f59e0b;margin-left:6px;}
-</style>
-<div id="shamsi-bar"><i class="far fa-calendar-alt"></i><span id="shamsi-date"></span></div>
-
-    <header>
+    <header class="site-header">
         <div class="nav-container">
-            <div class="logo-title">
-                <i class="fas fa-building"></i> مستر املاکی
-            </div>
-            <div style="display:flex; align-items:center; gap:16px; flex-wrap:wrap;">
-                <a href="articles.html" style="color: var(--accent-warm, #f59e0b); text-decoration: none; font-size: 0.9rem; font-weight: bold;"><i class="fas fa-newspaper"></i> مقالات</a>
-                <a href="course.html" style="color: var(--accent-warm, #f59e0b); text-decoration: none; font-size: 0.9rem; font-weight: bold;"><i class="fas fa-graduation-cap"></i> دوره طلایی</a>
-                <a href="https://kick.com/mramlaki" target="_blank" rel="noopener" style="color: var(--accent-warm, #f59e0b); text-decoration: none; font-size: 0.9rem; font-weight: bold;"><i class="fab fa-kickstarter"></i> کیک</a>
-                <a href="tools.html" style="color: var(--accent-warm, #f59e0b); text-decoration: none; font-size: 0.9rem; font-weight: bold;"><i class="fas fa-calculator"></i> ابزارها</a>
-                <span style="color: var(--text-muted); font-size: 1rem;">امیر قیصری</span>
-            </div>
+            <a class="brand-logo" href="/">
+                <span class="brand-badge"><i class="fas fa-building"></i></span>
+                <span>مستر املاکی</span>
+            </a>
+            <nav class="nav-links" aria-label="منوی اصلی">
+                <a href="/iraniyan-kharej.html">ایرانیان مقیم خارج</a>
+                <a href="/pr-ratio.html">محاسبه P/R</a>
+                <a href="/housing-loan-guide.html">وام مسکن</a>
+                <a href="/tools.html">ابزارها</a>
+                <a href="/course.html">دوره طلایی</a>
+                <a href="/articles.html">آرشیو مقالات</a>
+            </nav>
         </div>
     </header>
-    <div class="container">
 
+    <main class="container">
+        <!-- بنر اصلی -->
         <div class="hero-image-container">
-            <img src="og-image.jpg" alt="بنر اصلی مستر املاکی">
+            <img src="og-image.jpg" alt="تحلیل و پیش‌بینی بازار مسکن با مستر املاکی">
         </div>
 
-        <div class="hero-text-box">
-            <h1>به وب‌سایت رسمی <span class="highlight">مستر املاکی</span> خوش آمدید</h1>
-            <p>آموزش تخصصی مشاورین املاک و تحلیل تخصصی بازار مسکن توسط امیر قیصری</p>
-
-            <div class="social-buttons-grid">
-                <a href="https://www.youtube.com/@mramlaki" target="_blank" class="btn-social yt">یوتیوب</a>
-                <a href="https://www.aparat.com/mramlaki" target="_blank" class="btn-social ap">آپارات</a>
-                <a href="https://t.me/mramlaki1" target="_blank" class="btn-social tg">تلگرام</a>
-                <a href="https://ble.ir/mramlaki1" target="_blank" class="btn-social bl">بله</a>
+        <section class="surface-box hero-text-box">
+            <h1>تحلیل و پیش‌بینی <span class="highlight">بازار مسکن</span> ایران و تهران</h1>
+            <p>
+                مرجع داده‌محور امیر قیصری برای بررسی قیمت آپارتمان در تهران، شاخص‌های اجاره به قیمت و مشاوره صادقانه خرید ملک برای ایرانیان مقیم خارج.
+            </p>
+            <div class="social-row">
+                <a href="https://www.youtube.com/@mramlaki" target="_blank" rel="noopener" class="btn-pill btn-yt"><i class="fab fa-youtube"></i> یوتیوب</a>
+                <a href="https://www.aparat.com/mramlaki" target="_blank" rel="noopener" class="btn-pill btn-ap"><i class="fas fa-play-circle"></i> آپارات</a>
+                <a href="https://t.me/mramlaki1" target="_blank" rel="noopener" class="btn-pill btn-tg"><i class="fab fa-telegram"></i> تلگرام</a>
+                <a href="https://ble.ir/mramlaki1" target="_blank" rel="noopener" class="btn-pill btn-bl"><i class="fas fa-comments"></i> بله</a>
             </div>
-        </div>
+        </section>
 
-        <!-- بخش ویدیوها و دوره‌ها -->
-        <section id="videos">
-            <h3 class="section-title"><i class="fas fa-video"></i> آخرین ویدیوها و لایوها</h3>
+        <!-- صفحات ستونی کلیدی -->
+        <section style="margin-bottom: 2.5rem;">
+            <h2 class="section-title">صفحات ستونی و ابزارهای کلیدی</h2>
             <div class="grid">
+                <a class="card pillar-link" href="/iraniyan-kharej.html">
+                    <h3>خرید ملک برای ایرانیان مقیم خارج</h3>
+                    <p>کالبدشکافی عدد ۳۷.۵٪ در برابر واقعیت میدانی، تفاوت خریدار A و B و چک‌لیست خرید از راه دور.</p>
+                </a>
+                <a class="card pillar-link" href="/shakhes-gheymat-maskan-hpi.html">
+                    <h3>شاخص قیمت مسکن (HPI)</h3>
+                    <p>روش محاسبه، داده‌های رسمی و محدودیت‌های آمار مسکن برای پیش‌بینی واقع‌بینانه بازار.</p>
+                </a>
+                <a class="card pillar-link" href="/pr-ratio.html">
+                    <h3>محاسبه نسبت P/R مسکن</h3>
+                    <p>ارزیابی منطقی بودن قیمت آپارتمان نسبت به اجاره‌بها قبل از تصمیم به خرید.</p>
+                </a>
+                <a class="card pillar-link" href="/housing-loan-guide.html">
+                    <h3>راهنمای جامع وام مسکن</h3>
+                    <p>شرایط دریافت تسهیلات، خرید اوراق تسه و برآورد اقساط برای خریداران واقعی.</p>
+                </a>
+            </div>
+        </section>
 
+        <!-- ویدیوها و لایوها (بدون وابستگی به api.rss2json.com) -->
+        <section id="videos" style="margin-bottom: 2.5rem;">
+            <h2 class="section-title"><i class="fas fa-video"></i> آخرین ویدیوها و لایوها</h2>
+            <div class="grid">
                 <article class="card">
                     <div class="video-container">
-                        <iframe id="yt-auto-embed" src="https://www.youtube.com/embed/1fXalnwZq7M" title="آخرین ویدیوی کانال یوتیوب مستر املاکی" loading="lazy" allowfullscreen></iframe>
+                        <iframe src="https://www.youtube.com/embed/1fXalnwZq7M" title="ویدیوی تحلیلی کانال یوتیوب مستر املاکی" loading="lazy" allowfullscreen></iframe>
                     </div>
                     <div class="card-body">
-                        <h4><i class="fab fa-youtube" style="color:#dc2626;"></i> کانال یوتیوب مستر املاکی</h4>
-                        <p>پخش خودکار جدیدترین ویدیو و لایو تحلیلی منتشرشده در کانال یوتیوب.</p>
-                        <a href="https://www.youtube.com/@mramlaki" target="_blank" class="btn-read-more">ورود به کانال یوتیوب <i class="fas fa-arrow-left"></i></a>
+                        <h3>کانال یوتیوب مستر املاکی</h3>
+                        <p>تحلیل‌های ویدیویی و لایوهای تخصصی بازار مسکن ایران و تهران.</p>
+                        <a href="https://www.youtube.com/@mramlaki" target="_blank" rel="noopener" class="btn-read-more">ورود به یوتیوب <i class="fas fa-arrow-left"></i></a>
                     </div>
                 </article>
-
                 <article class="card">
                     <div class="video-container">
                         <iframe src="https://www.aparat.com/video/video/embed/videohash/edl95na/vt/frame" title="ویدیوهای آپارات مستر املاکی" loading="lazy" allowfullscreen></iframe>
                     </div>
                     <div class="card-body">
-                        <h4><i class="fas fa-play-circle" style="color:#ed145b;"></i> کانال رسمی آپارات مستر املاکی</h4>
+                        <h3>کانال رسمی آپارات مستر املاکی</h3>
                         <p>مشاهده جدیدترین تحلیل‌های بازار مسکن و دوره‌های آموزشی در آپارات.</p>
-                        <a href="https://www.aparat.com/mramlaki" target="_blank" class="btn-read-more">ورود به کانال آپارات <i class="fas fa-arrow-left"></i></a>
+                        <a href="https://www.aparat.com/mramlaki" target="_blank" rel="noopener" class="btn-read-more">ورود به آپارات <i class="fas fa-arrow-left"></i></a>
                     </div>
                 </article>
-
             </div>
         </section>
 
-        <!-- بخش مقالات و تحلیل‌ها -->
-        <section id="articles">
-            <h3 class="section-title"><i class="fas fa-newspaper"></i> مقالات و تحلیل‌های تخصصی</h3>
+        <!-- مقالات و تحلیل‌های تخصصی -->
+        <section id="articles" style="margin-bottom: 2.5rem;">
+            <h2 class="section-title"><i class="fas fa-newspaper"></i> جدیدترین مقالات و تحلیل‌های تخصصی</h2>
             <div class="grid">
-
-                                <article class="card">
-                    <img src="alan-kay-alone-metacognition-thumb.jpg" alt="آلن کی، متاکاگنیشن و درآمد کوچک بادوام" class="card-img" onerror="this.src='og-image.jpg'">
+                <!-- مقاله جدید: ایرانیان مقیم خارج -->
+                <article class="card">
+                    <img src="iraniyan-kharej-thumb.jpg" alt="۳۷.۵ درصد یا دو برابر؟ خرید ملک در ایران برای ایرانیان مقیم خارج" class="card-img" loading="lazy" onerror="this.src='og-image.jpg'">
                     <div class="card-body">
-                        <h4>آلن کی در Alone + رایان سرهانت + متاکاگنیشن؛ چرا ساده‌ترین کارها در بحران نجات‌بخش است؟</h4>
-                        <p>از سادگی آلن کی تا متاکاگنیشن و درآمد کوچک بادوام؛ راهنمای تصمیم‌گیری آرام در بازار قفل‌شده‌ی ملک.</p>
-                        <a href="alan-kay-alone-metacognition.html" class="btn-read-more">مطالعه مقاله <i class="fas fa-arrow-left"></i></a>
+                        <h3>۳۷.۵ درصد یا دو برابر؟ خرید ملک برای ایرانیان مقیم خارج</h3>
+                        <p>واقعیتی که آمار رسمی مسکن در رکود پنهان می‌کند، تفاوت خریدار بازنشستگی (A) و سرمایه‌گذاری (B) و نکات پیش از تصمیم.</p>
+                        <a href="/iraniyan-kharej.html" class="btn-read-more">مطالعه مقاله <i class="fas fa-arrow-left"></i></a>
                     </div>
                 </article>
 
-<article class="card">
-                    <img src="shahrak-aghmari-thumb.jpg" alt="قیمت آپارتمان در شهرک‌های اقماری تهران" class="card-img" onerror="this.src='og-image.jpg'">
+                <article class="card">
+                    <img src="alan-kay-alone-metacognition-thumb.jpg" alt="آلن کی، متاکاگنیشن و درآمد کوچک بادوام" class="card-img" loading="lazy" onerror="this.src='og-image.jpg'">
                     <div class="card-body">
-                        <h4>قیمت آپارتمان در شهرک‌های اقماری تهران؛ پردیس، پرند، اندیشه و هشتگرد در مهر ۱۴۰۵</h4>
-                        <p>مقایسه‌ی قیمت هر متر آپارتمان در شهرک‌های اقماری با جدول بهمن ۱۴۰۴ تا مهر ۱۴۰۵ و تحلیل بازار.</p>
-                        <a href="shahrak-aghmari-tehran.html" class="btn-read-more">مطالعه مقاله <i class="fas fa-arrow-left"></i></a>
+                        <h3>آلن کی، متاکاگنیشن و تصمیم‌گیری در رکود ملکی</h3>
+                        <p>از سادگی در بحران تا تصمیم‌گیری آرام در بازار قفل‌شده ملک.</p>
+                        <a href="/alan-kay-alone-metacognition.html" class="btn-read-more">مطالعه مقاله <i class="fas fa-arrow-left"></i></a>
                     </div>
                 </article>
 
-<article class="card">
-                    <img src="vaghti-pishgoui-shekast-mikhorad-thumb.jpg" alt="وقتی پیشگویی شکست می‌خورد" class="card-img" onerror="this.src='og-image.jpg'">
+                <article class="card">
+                    <img src="shahrak-aghmari-thumb.jpg" alt="قیمت آپارتمان در شهرک‌های اقماری تهران" class="card-img" loading="lazy" onerror="this.src='og-image.jpg'">
                     <div class="card-body">
-                        <h4>وقتی پیشگویی شکست می‌خورد؛ چرا در لحظه‌ی خطا محکم‌تر به باورمان می‌چسبیم؟</h4>
-                        <p>داستان دوروتی مارتین، آزمایش فستینگر و نظریه‌ی ناهماهنگی شناختی، با درس‌هایی برای تصمیم‌گیری ملکی.</p>
-                        <a href="vaghti-pishgoui-shekast-mikhorad.html" class="btn-read-more">مطالعه مقاله <i class="fas fa-arrow-left"></i></a>
+                        <h3>قیمت آپارتمان در شهرک‌های اقماری تهران</h3>
+                        <p>مقایسه قیمت هر متر آپارتمان در پردیس، پرند، اندیشه و هشتگرد و تحلیل بازار.</p>
+                        <a href="/shahrak-aghmari-tehran.html" class="btn-read-more">مطالعه مقاله <i class="fas fa-arrow-left"></i></a>
                     </div>
                 </article>
 
-<article class="card">
-                    <img src="shakhes-gheymat-maskan-hpi-thumb.jpg" alt="شاخص قیمت مسکن HPI" class="card-img" onerror="this.src='og-image.jpg'">
+                <article class="card">
+                    <img src="vaghti-pishgoui-shekast-mikhorad-thumb.jpg" alt="وقتی پیشگویی شکست می‌خورد" class="card-img" loading="lazy" onerror="this.src='og-image.jpg'">
                     <div class="card-body">
-                        <h4>شاخص قیمت مسکن (HPI) چیست و در ایران چگونه محاسبه می‌شود؟</h4>
-                        <p>راهنمای ساده‌ی HPI، روش میانگین حسابی و موزون، داده‌ی مرکز آمار و بانک مرکزی و محدودیت‌های آمار مسکن.</p>
-                        <a href="shakhes-gheymat-maskan-hpi.html" class="btn-read-more">مطالعه مقاله <i class="fas fa-arrow-left"></i></a>
+                        <h3>وقتی پیشگویی شکست می‌خورد</h3>
+                        <p>چرا در لحظه خطا محکم‌تر به باورمان می‌چسبیم؟ درس‌هایی برای تصمیم‌گیری ملکی.</p>
+                        <a href="/vaghti-pishgoui-shekast-mikhorad.html" class="btn-read-more">مطالعه مقاله <i class="fas fa-arrow-left"></i></a>
                     </div>
                 </article>
 
-<article class="card">
-                    <img src="soghoote-shakhes-jahani-maskan-thumb.jpg" alt="سقوط شاخص جهانی قیمت مسکن" class="card-img" onerror="this.src='og-image.jpg'">
+                <article class="card">
+                    <img src="shakhes-gheymat-maskan-hpi-thumb.jpg" alt="شاخص قیمت مسکن HPI" class="card-img" loading="lazy" onerror="this.src='og-image.jpg'">
                     <div class="card-body">
-                        <h4>سقوط شاخص جهانی قیمت مسکن؛ کدام کشورها هنوز رشد دارند؟</h4>
-                        <p>چرا قیمت اسمی مسکن بالا رفته اما قیمت واقعی پایین آمده؛ و این موضوع برای خریدار ایرانی چه معنایی دارد.</p>
-                        <a href="soghoote-shakhes-jahani-maskan.html" class="btn-read-more">مطالعه مقاله <i class="fas fa-arrow-left"></i></a>
+                        <h3>شاخص قیمت مسکن (HPI) چیست و چگونه محاسبه می‌شود؟</h3>
+                        <p>راهنمای ساده HPI، داده مرکز آمار و بانک مرکزی و محدودیت‌های آمار مسکن.</p>
+                        <a href="/shakhes-gheymat-maskan-hpi.html" class="btn-read-more">مطالعه مقاله <i class="fas fa-arrow-left"></i></a>
                     </div>
                 </article>
 
-<article class="card">
-                    <img src="economist-2027-thumb.jpg" alt="طرح روی جلد اکونومیست ۲۰۲۷ و تحلیل طنز" class="card-img" onerror="this.src='og-image.jpg'">
+                <article class="card">
+                    <img src="soghoote-shakhes-jahani-maskan-thumb.jpg" alt="سقوط شاخص جهانی قیمت مسکن" class="card-img" loading="lazy" onerror="this.src='og-image.jpg'">
                     <div class="card-body">
-                        <h4>کالبدشکافی طنزآمیز روی جلد اکونومیست ۲۰۲۷؛ نقشه‌ی راه جهان یا پوکه؟</h4>
-                        <p>یادداشت طنز امیر قیصری درباره‌ی طرح «The World Ahead 2027»، همراه با لایو تحلیلی مستر املاکی.</p>
-                        <a href="economist-2027-tanz.html" class="btn-read-more">مطالعه مقاله <i class="fas fa-arrow-left"></i></a>
+                        <h3>سقوط شاخص جهانی قیمت مسکن</h3>
+                        <p>چرا قیمت اسمی مسکن بالا رفته اما قیمت واقعی پایین آمده و معنای آن برای خریدار ایرانی.</p>
+                        <a href="/soghoote-shakhes-jahani-maskan.html" class="btn-read-more">مطالعه مقاله <i class="fas fa-arrow-left"></i></a>
                     </div>
                 </article>
-
-
-            <h3 style="color:#94a3b8; font-size:1rem; margin:2rem 0 1rem;">ابزارها و راهنماهای ثابت</h3>
-            <article class="card loan-card">
-                    <img src="tools-thumb.jpg" alt="ابزارهای محاسباتی مسکن" class="card-img" onerror="this.src='og-image.jpg'">
-                    <div class="card-body">
-                        <h3><i class="fas fa-calculator"></i> ابزارهای محاسباتی مسکن</h3>
-                        <p>محاسبه آنلاین شاخص P/R، قسط وام مسکن و قدرالسهم زمین؛ نتیجه رو فوری همین‌جا ببینید.</p>
-                        <a href="tools.html">رفتن به ابزارها</a>
-                    </div>
-                </article>
-
-<article class="card loan-card">
-                    <img src="housing-loan-guide-thumb.jpg" alt="صفر تا صد وام بانک مسکن" class="card-img" onerror="this.src='og-image.jpg'">
-                    <div class="card-body">
-                        <h3>صفر تا صد وام بانک مسکن</h3>
-                        <p>راهنمای کامل دریافت وام خرید مسکن، اقساط وام ۱.۲۵ میلیاردی، خرید اوراق تسه و شرایط زوجین.</p>
-                        <a href="housing-loan-guide.html">مشاهده و مطالعه مقاله</a>
-                    </div>
-                </article>
-
-            <div style="text-align:center; margin:1.8rem 0 1rem;">
-                <a href="articles.html" style="display:inline-block; background:#d97706; color:#0f172a; padding:12px 28px; border-radius:25px; text-decoration:none; font-weight:bold;">
-                    <i class="fas fa-newspaper"></i> مشاهده همه مقالات (آرشیو کامل)
-                </a>
-            </div>
-            
-
             </div>
 
-            <div style="text-align:center; margin-top:1.8rem;">
-                <a href="articles.html" style="display:inline-flex; align-items:center; gap:8px; background: var(--accent-amber); color:#0f172a; padding:12px 28px; border-radius:25px; text-decoration:none; font-weight:bold;">
-                    <i class="fas fa-layer-group"></i> مشاهده همه مقالات
+            <div style="text-align: center; margin-top: 1.8rem;">
+                <a href="/articles.html" class="btn-pill" style="background: var(--accent-amber); color: #0b1020;">
+                    <i class="fas fa-layer-group"></i> مشاهده همه مقالات (آرشیو کامل)
                 </a>
             </div>
         </section>
 
-        <!-- بخش درباره من -->
-        <section id="about">
+        <!-- درباره من -->
+        <section id="about" class="surface-box">
             <div class="about-section">
-                <img src="amir-profile.jpg" alt="امیر قیصری - مستر املاکی" class="about-img">
+                <img src="amir-profile.jpg" alt="امیر قیصری - مستر املاکی" class="about-img" loading="lazy">
                 <div class="about-content">
-                    <h3>امیر قیصری | مستر املاکی</h3>
-                    <h5>کارشناس مدیریت، مدرس و منتور بازار املاک</h5>
-                    <p>
-                        ارائه تحلیل‌های دقیق اقتصادی بازار مسکن، آموزش تکنیک‌های کاربردی و کلیدی برای مشاورین املاک، و بررسی تخصصی طرح‌های نوین سرمایه‌گذاری ملکی در ایران.
+                    <h2>امیر قیصری | مستر املاکی</h2>
+                    <h3>کارشناس مدیریت، مدرس و منتور بازار املاک</h3>
+                    <p style="color: #e2e8f0;">
+                        ارائه تحلیل‌های دقیق اقتصادی بازار مسکن، آموزش تکنیک‌های کاربردی برای مشاورین املاک و مشورت صادقانه و منصفانه به خریداران واقعی ملک در ایران و خارج از کشور.
                     </p>
                 </div>
             </div>
         </section>
 
-        <!-- بخش تماس (فرم غیرفعال حذف شد؛ فقط دکمه‌های مستقیم) -->
-        <section id="contact">
-            <div class="contact-box">
-                <h3 class="section-title" style="border:none; padding:0; margin-bottom:1rem; justify-content:center;"><i class="fas fa-paper-plane"></i> ارتباط مستقیم</h3>
-                <p class="contact-hint">برای مشاوره یا ارسال پیام، از طریق یکی از پیام‌رسان‌های زیر در تماس باشید.</p>
-                <div class="bot-actions">
-                    <a href="https://t.me/mramlaki1" target="_blank" class="btn-bot tg"><i class="fab fa-telegram"></i> ارتباط در تلگرام</a>
-                    <a href="https://ble.ir/mramlaki1" target="_blank" class="btn-bot bl"><i class="fas fa-comments"></i> ارتباط در پیام‌رسان بله</a>
-                </div>
+        <!-- ارتباط مستقیم -->
+        <section id="contact" class="surface-box" style="text-align: center; max-width: 760px; margin-left: auto; margin-right: auto;">
+            <h2 class="section-title" style="border: none; padding: 0; margin-bottom: 0.8rem;">ارتباط مستقیم</h2>
+            <p style="color: var(--text-muted); margin-bottom: 1.2rem;">برای مشاوره یا ارسال پیام، از طریق یکی از پیام‌رسان‌های زیر در تماس باشید.</p>
+            <div class="social-row">
+                <a href="https://t.me/mramlaki1" target="_blank" rel="noopener" class="btn-pill btn-tg"><i class="fab fa-telegram"></i> ارتباط در تلگرام</a>
+                <a href="https://ble.ir/mramlaki1" target="_blank" rel="noopener" class="btn-pill btn-bl"><i class="fas fa-comments"></i> ارتباط در پیام‌رسان بله</a>
             </div>
         </section>
 
-        <!-- بخش تبلیغات و همکاری پروژه‌های ملکی (پایین صفحه، قبل از فوتر) -->
-        <section class="ad-section">
+        <!-- همکاری و تبلیغات -->
+        <section class="surface-box ad-section">
             <span class="ad-badge">فرصت ویژه همکاری و تبلیغات</span>
-            <h2>اینجا محل دیده شدن پروژه و آژانس املاک شماست!</h2>
-            <p>
-                دعوت از آژانس‌های املاک پیشرو، سازندگان شهرک‌های ویلایی (ایران و بین‌الملل) و انبوه سازان جهت معرفی و تبلیغ پروژه‌ها به جامعه چند هزار نفری خریداران و سرمایه‌گذاران تخصصی مسکن.
+            <h2 style="color: #fff; font-size: 1.35rem; margin-bottom: 0.7rem;">اینجا محل دیده شدن پروژه و آژانس املاک شماست!</h2>
+            <p style="color: var(--text-muted); max-width: 700px; margin: 0 auto 1.2rem auto;">
+                معرفی پروژه‌های معتبر ملکی به جامعه خریداران و سرمایه‌گذاران تخصصی مسکن در سایت، لایو یوتیوب، تلگرام، بله و آپارات.
             </p>
-
-            <div class="ad-plans">
-                <div class="ad-plan">
-                    <h4>📌 بنر وب‌سایت</h4>
-                    <p>نمایش اختصاصی بنر پروژه در صفحات پربازدید سایت</p>
-                </div>
-                <div class="ad-plan">
-                    <h4>🎬 معرفی در لایو و یوتیوب</h4>
-                    <p>تحلیل تخصصی و معرفی پروژه در ویدیوهای مستر املاکی</p>
-                </div>
-                <div class="ad-plan">
-                    <h4>📢 پوشش شبکه‌های اجتماعی</h4>
-                    <p>انتشار پست و استوری اختصاصی در تلگرام، بله و آپارات</p>
-                </div>
-            </div>
-
-            <div class="ad-actions">
-                <a href="https://t.me/mramlaki1" target="_blank" class="tg"><i class="fab fa-telegram"></i> ارتباط در تلگرام</a>
-                <a href="mailto:info@mramlaki.ir" class="email">✉️ ارسال ایمیل پشتیبانی</a>
+            <div class="social-row">
+                <a href="https://t.me/mramlaki1" target="_blank" rel="noopener" class="btn-pill btn-tg"><i class="fab fa-telegram"></i> هماهنگی در تلگرام</a>
+                <a href="mailto:info@mramlaki.ir" class="btn-pill" style="background: #ea4335;">✉️ ارسال ایمیل</a>
             </div>
         </section>
 
-    </div>
-
-    <section class="sponsor-section">
+        <!-- حامیان مالی -->
+        <section class="sponsor-section">
             <h3><i class="fas fa-handshake"></i> حامیان مالی</h3>
             <a href="https://www.mrmoalemai.ir" target="_blank" rel="noopener sponsored" title="آقا معلم هوشمند">
                 <img src="sponsor-moalem-728x90.jpg" alt="آقا معلم هوشمند" class="sponsor-banner" width="728" height="90" loading="lazy" onerror="this.style.display='none'">
             </a>
         </section>
+    </main>
 
-    <footer>
-        <p>تمامی حقوق متعلق به <strong>وب‌سایت رسمی مستر املاکی (امیر قیصری)</strong> می‌باشد © ۱۴۰۵</p>
+    <footer class="site-footer">
+        <p>تمامی حقوق متعلق به <strong>وب‌سایت رسمی مستر املاکی (امیر قیصری)</strong> است © ۱۴۰۵</p>
     </footer>
-
-    <!-- اسکریپت خودکار دریافت آخرین ویدیوی یوتیوب (در صورت خطا، ویدیوی پیش‌فرض بالا نمایش داده می‌شود) -->
-    <script>
-        const channelID = "UCC5VMPT7fbZs4gCE-G4Qwng";
-        const rssFeedUrl = `https://api.rss2json.com/v1/api.json?rss_url=https://www.youtube.com/feeds/videos.xml?channel_id=${channelID}`;
-
-        fetch(rssFeedUrl)
-            .then(response => response.json())
-            .then(data => {
-                if (data.items && data.items.length > 0) {
-                    const latestVideo = data.items[0];
-                    const videoID = latestVideo.guid.split(':')[2];
-                    document.getElementById('yt-auto-embed').src = `https://www.youtube.com/embed/${videoID}`;
-                }
-            })
-            .catch(err => console.log('دریافت ویدیوی یوتیوب با خطا مواجه شد، ویدیوی پیش‌فرض نمایش داده می‌شود:', err));
-    </script>
-
-<script>
-(function(){
-  var el=document.getElementById('shamsi-date');
-  if(!el) return;
-  try{
-    el.textContent=new Intl.DateTimeFormat('fa-IR-u-ca-persian',{weekday:'long',year:'numeric',month:'long',day:'numeric'}).format(new Date());
-  }catch(e){ el.textContent=''; }
-})();
-</script>
 </body>
 </html>

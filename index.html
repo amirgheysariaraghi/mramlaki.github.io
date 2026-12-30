@@ -140,6 +140,11 @@
             gap: 6px;
             margin-top: 0.8rem;
         }
+        .pillars-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 1.25rem;
+        }
         .pillar-link {
             text-decoration: none;
             color: inherit;
@@ -236,6 +241,20 @@
         @media (max-width: 768px) {
             .hero-image-container { height: 220px; }
             .about-section { justify-content: center; text-align: center; }
+            .pillars-grid { grid-template-columns: 1fr; }
+            .site-header .nav-container { flex-wrap: nowrap; gap: 8px; }
+            .site-header .nav-links {
+                flex-wrap: nowrap;
+                overflow-x: auto;
+                -webkit-overflow-scrolling: touch;
+                scrollbar-width: none;
+                gap: 6px;
+                padding-bottom: 2px;
+            }
+            .site-header .nav-links::-webkit-scrollbar { display: none; }
+            .site-header .nav-links a { white-space: nowrap; font-size: 0.85rem; padding: 5px 10px; }
+            .social-row { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+            .social-row .btn-pill { justify-content: center; padding: 8px 12px; font-size: 0.88rem; }
         }
     </style>
 </head>
@@ -279,7 +298,7 @@
         <!-- صفحات ستونی کلیدی -->
         <section style="margin-bottom: 2.5rem;">
             <h2 class="section-title">صفحات ستونی و ابزارهای کلیدی</h2>
-            <div class="grid">
+            <div class="pillars-grid">
                 <a class="card pillar-link" href="/iraniyan-kharej.html">
                     <h3>خرید ملک برای ایرانیان مقیم خارج</h3>
                     <p>کالبدشکافی عدد ۳۷.۵٪ در برابر واقعیت میدانی، تفاوت خریدار A و B و چک‌لیست خرید از راه دور.</p>
@@ -299,7 +318,7 @@
             </div>
         </section>
 
-        <!-- ویدیوها و لایوها (بدون وابستگی به api.rss2json.com) -->
+        <!-- ویدیوها و لایوها -->
         <section id="videos" style="margin-bottom: 2.5rem;">
             <h2 class="section-title"><i class="fas fa-video"></i> آخرین ویدیوها و لایوها</h2>
             <div class="grid">
@@ -330,7 +349,6 @@
         <section id="articles" style="margin-bottom: 2.5rem;">
             <h2 class="section-title"><i class="fas fa-newspaper"></i> جدیدترین مقالات و تحلیل‌های تخصصی</h2>
             <div class="grid">
-                <!-- مقاله جدید: ایرانیان مقیم خارج -->
                 <article class="card">
                     <img src="iraniyan-kharej-thumb.jpg" alt="۳۷.۵ درصد یا دو برابر؟ خرید ملک در ایران برای ایرانیان مقیم خارج" class="card-img" loading="lazy" onerror="this.src='og-image.jpg'">
                     <div class="card-body">
